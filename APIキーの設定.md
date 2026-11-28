@@ -35,9 +35,6 @@ Spectra は、翻訳に Google の **Gemini API** を使います。API キー�
 キーの中身は設定ファイルには書かず、OS の資格情報ストアにだけ保存します（設定ファイルには名前と順番だけを書きます）。
 コマンドラインでは `spectra key set gemini --label 名前` で追加し、`spectra key status` で一覧と今日の上限の状況を確認できます（[[コマンドライン]]）。
 
-> [!NOTE]
-> 複数のキーを使うときも、Google の [Gemini API の利用規約](https://ai.google.dev/gemini-api/terms) に従ってください。
-
 ## 無料枠について
 
 - 無料枠には **1 分あたり・1 日あたりの回数の上限** があります。現在の上限は [AI Studio](https://aistudio.google.com/) で確認できます。
